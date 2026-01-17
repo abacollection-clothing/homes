@@ -1,0 +1,203 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Segoe UI, sans-serif;
+}
+
+body {
+    background: #F5F1ED;
+    color: #252323;
+}
+
+/* HEADER */
+header {
+    background: #252323;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #F5F1ED;
+}
+
+nav a {
+    color: #F5F1ED;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #F5F1ED;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    background: #70798C;
+    color: #fff;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 40px 0;
+}
+
+.tabs a {
+    padding: 10px 22px;
+    background: #70798C;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.tabs a:hover {
+    background: #252323;
+    transform: translateY(-3px);
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 50px;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.price {
+    font-weight: bold;
+    color: #70798C;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin: 40px auto 0;
+    padding: 12px 30px;
+    background: #252323;
+    color: #F5F1ED;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #A99985;
+    color: #fff;
+}
+
+/* TAGS */
+.tag {
+    display: inline-block;
+    margin-top: 10px;
+    background: #70798C;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* CONTACT */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: #252323;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #A99985;
+}
+
+/* FOOTER */
+footer {
+    background: #252323;
+    color: #F5F1ED;
+    padding: 35px;
+    text-align: center;
+    margin-top: 80px;
+}
+
+footer a {
+    color: #F5F1ED;
+    margin: 0 12px;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #fff;
+}
